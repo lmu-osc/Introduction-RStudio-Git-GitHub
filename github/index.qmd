@@ -3,9 +3,9 @@ title: "Create an account on GitHub"
 ---
 
 
-Although git can be used on its own, most people choose to use it in conjunction with an online repository service. The most popular of these, by far, is GitHub.
+Although git can be used on its own, most people choose to use it in conjunction with an online repository service. The most popular of these, by far, is GitHub [@perezriverol2016].
 
-It has become so standard that some organisations will ask to see your GitHub profile as part of job applications!
+It has become so standard that some organisations will ask to see your GitHub profile as part of job applications [@perezriverol2016]!
 
 * Create a free account on GitHub.
     * <a href="https://github.com/join" target ="_blank">https://github.com/join</a>

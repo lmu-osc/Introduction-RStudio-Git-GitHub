@@ -2,7 +2,7 @@
 title: "Secure the connection between your computer and GitHub"
 ---
 
-When working with a GitHub repository, you'll often need to identify yourself to GitHub using your username and password. However, since August 2021, higher security standards for this connection have become mandatory. Therefore, today we will use **SSH keys** to secure your identification to GitHub, as this is a common way to secure connections, which you may encounter again in other contexts in the future. 
+When working with a GitHub repository, you'll often need to identify yourself to GitHub using your username and password. However, since August 2021, higher security standards for this connection have become mandatory [@github_tokenauth2021]. Therefore, today we will use **SSH keys** to secure your identification to GitHub, as this is a common way to secure connections, which you may encounter again in other contexts in the future. 
 
 SSH keys come in pairs, a public key that gets shared with services like GitHub, and a private key that is stored only on your computer. If the keys match, you're granted access.
 
@@ -172,7 +172,7 @@ ssh-add ~/.ssh/github
 
 ## Testing your connection to GitHub
 
-(These instructions are a slightly abbreviated version of the page here: https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection)
+(These instructions are a slightly abbreviated version of [GitHub's guide to testing your SSH connection](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection) [@githubdocs_testssh].)
 
 Finally, we can "ask" GitHub at the command line if our connection is acceptable with the following code:
 

@@ -8,7 +8,7 @@ RStudio version control functionality is provided by another software called **g
 
 ## Install git
 
-Git is one of the most popular version control systems in the world. It is free and open source.
+Git is one of the most popular version control systems in the world [@chacon2014progit]. It is free and open source.
 
 * Windows & OS X: <a href="http://git-scm.com/downloads" target ="_blank">http://git-scm.com/downloads</a>
     *  Windows: download the .exe file, run it and accept all the default settings (unless you know what you are doing) and keep clicking 'next'
