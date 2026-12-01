@@ -57,7 +57,26 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="site_libs/quarto-nav/headroom.min.js"></script>
@@ -497,7 +516,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 </header><section id="about-this-work" class="level2"><h2 class="anchored" data-anchor-id="about-this-work">About this work</h2>
-<p>This work was originally created by <a href="https://github.com/mikecroucher">Mike Croucher</a> from <a href="https://github.com/RSE-Sheffield">RSE-Sheffield</a> under a <a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode">Creative Commons Attribution Share Alike 4.0 International</a>. It was subsequently adapted by <a href="https://www.osc.uni-muenchen.de/about_us/coordinator/index.html">Malika Ihle</a> during her time at <a href="https://ox.ukrn.org/">Reproducible Research Oxford</a> and alter the the <a href="https://www.osc.uni-muenchen.de/index.html">LMU Open Science Center</a>. The overview image is from <a href="https://duzun.me/tips/git">Dumitru Uzun</a>. You are free to use this work in your own projects.</p>
+<p>This work was originally created by <a href="https://github.com/mikecroucher">Mike Croucher</a> from <a href="https://github.com/RSE-Sheffield">RSE-Sheffield</a> under a <a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode">Creative Commons Attribution Share Alike 4.0 International</a>. The <a href="https://doi.org/10.5281/zenodo.61435">original repository</a> was created for a workshop organised by Malika Ihle at the International Society for Behavioural Ecology conference <span class="citation" data-cites="croucher2016">(<a href="#ref-croucher2016" role="doc-biblioref">Croucher and Krystalli 2016</a>)</span>. It was subsequently adapted by <a href="https://www.osc.uni-muenchen.de/about_us/coordinator/index.html">Malika Ihle</a> during her time at <a href="https://ox.ukrn.org/">Reproducible Research Oxford</a> and later at the <a href="https://www.osc.uni-muenchen.de/index.html">LMU Open Science Center</a>. The overview image is from <a href="https://duzun.me/tips/git">Dumitru Uzun</a> <span class="citation" data-cites="uzun_gittips">(<a href="#ref-uzun_gittips" role="doc-biblioref">Uzun, n.d.</a>)</span>. You are free to use this work in your own projects.</p>
 </section><section id="before-the-session" class="level2"><h2 class="anchored" data-anchor-id="before-the-session">Before the session</h2>
 <p>Please watch this 10 min introductory <a href="https://osf.io/dcqt9/">videorecording</a>.</p>
 </section><section id="overview-of-the-exercice" class="level2"><h2 class="anchored" data-anchor-id="overview-of-the-exercice">Overview of the exercice</h2>
@@ -596,7 +615,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <!-- -->
 
-</section><a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main><!-- /main --><script id="quarto-html-after-body" type="application/javascript">
+
+</section><a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-croucher2016" class="csl-entry" role="listitem">
+Croucher, Mike, and Anna Krystalli. 2016. <em>Introduction to Version Control with RStudio</em>. Released. <a href="https://doi.org/10.5281/zenodo.61435">https://doi.org/10.5281/zenodo.61435</a>.
+</div>
+<div id="ref-uzun_gittips" class="csl-entry" role="listitem">
+Uzun, Dumitru. n.d. <em>Git Tips</em>. Duzun.me. <a href="https://duzun.me/tips/git">https://duzun.me/tips/git</a>.
+</div>
+</div></section></div></main><!-- /main --><script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
@@ -1217,7 +1244,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="fu">## About this work</span></span>
 <span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>This work was originally created by <span class="co">[</span><span class="ot">Mike Croucher</span><span class="co">](https://github.com/mikecroucher)</span> from <span class="co">[</span><span class="ot">RSE-Sheffield</span><span class="co">](https://github.com/RSE-Sheffield)</span> under a <span class="co">[</span><span class="ot">Creative Commons Attribution Share Alike 4.0 International</span><span class="co">](https://creativecommons.org/licenses/by-sa/4.0/legalcode)</span>.  It was subsequently adapted by <span class="co">[</span><span class="ot">Malika Ihle</span><span class="co">](https://www.osc.uni-muenchen.de/about_us/coordinator/index.html)</span> during her time at <span class="co">[</span><span class="ot">Reproducible Research Oxford</span><span class="co">](https://ox.ukrn.org/)</span> and alter the the <span class="co">[</span><span class="ot">LMU Open Science Center</span><span class="co">](https://www.osc.uni-muenchen.de/index.html)</span>. The overview image is from <span class="co">[</span><span class="ot">Dumitru Uzun</span><span class="co">](https://duzun.me/tips/git)</span>. You are free to use this work in your own projects. </span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>This work was originally created by <span class="co">[</span><span class="ot">Mike Croucher</span><span class="co">](https://github.com/mikecroucher)</span> from <span class="co">[</span><span class="ot">RSE-Sheffield</span><span class="co">](https://github.com/RSE-Sheffield)</span> under a <span class="co">[</span><span class="ot">Creative Commons Attribution Share Alike 4.0 International</span><span class="co">](https://creativecommons.org/licenses/by-sa/4.0/legalcode)</span>. The <span class="co">[</span><span class="ot">original repository</span><span class="co">](https://doi.org/10.5281/zenodo.61435)</span> was created for a workshop organised by Malika Ihle at the International Society for Behavioural Ecology conference <span class="co">[</span><span class="ot">@croucher2016</span><span class="co">]</span>. It was subsequently adapted by <span class="co">[</span><span class="ot">Malika Ihle</span><span class="co">](https://www.osc.uni-muenchen.de/about_us/coordinator/index.html)</span> during her time at <span class="co">[</span><span class="ot">Reproducible Research Oxford</span><span class="co">](https://ox.ukrn.org/)</span> and later at the <span class="co">[</span><span class="ot">LMU Open Science Center</span><span class="co">](https://www.osc.uni-muenchen.de/index.html)</span>. The overview image is from <span class="co">[</span><span class="ot">Dumitru Uzun</span><span class="co">](https://duzun.me/tips/git)</span> <span class="co">[</span><span class="ot">@uzun_gittips</span><span class="co">]</span>. You are free to use this work in your own projects. </span>
 <span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a><span class="fu">## Before the session </span></span>
 <span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>Please watch this 10 min introductory <span class="co">[</span><span class="ot">videorecording</span><span class="co">](https://osf.io/dcqt9/)</span>.</span>

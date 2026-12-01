@@ -61,7 +61,26 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -527,8 +546,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>Although git can be used on its own, most people choose to use it in conjunction with an online repository service. The most popular of these, by far, is GitHub.</p>
-<p>It has become so standard that some organisations will ask to see your GitHub profile as part of job applications!</p>
+<p>Although git can be used on its own, most people choose to use it in conjunction with an online repository service. The most popular of these, by far, is GitHub <span class="citation" data-cites="perezriverol2016">(<a href="#ref-perezriverol2016" role="doc-biblioref"><span class="nocase">Perez-Riverol et al.</span> 2016</a>)</span>.</p>
+<p>It has become so standard that some organisations will ask to see your GitHub profile as part of job applications <span class="citation" data-cites="perezriverol2016">(<a href="#ref-perezriverol2016" role="doc-biblioref"><span class="nocase">Perez-Riverol et al.</span> 2016</a>)</span>!</p>
 <ul>
 <li>Create a free account on GitHub.
 <ul>
@@ -542,7 +561,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <!-- -->
 
 
-<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-perezriverol2016" class="csl-entry" role="listitem">
+<span class="nocase">Perez-Riverol, Yasset, Laurent Gatto, Rui Wang, Timo Sachsenberg, et al.</span> 2016. <span>“Ten Simple Rules for Taking Advantage of Git and GitHub.”</span> <em>PLOS Computational Biology</em> 12 (7): e1004947. <a href="https://doi.org/10.1371/journal.pcbi.1004947">https://doi.org/10.1371/journal.pcbi.1004947</a>.
+</div>
+</div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -1161,9 +1185,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>Although git can be used on its own, most people choose to use it in conjunction with an online repository service. The most popular of these, by far, is GitHub.</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>Although git can be used on its own, most people choose to use it in conjunction with an online repository service. The most popular of these, by far, is GitHub <span class="co">[</span><span class="ot">@perezriverol2016</span><span class="co">]</span>.</span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>It has become so standard that some organisations will ask to see your GitHub profile as part of job applications!</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>It has become so standard that some organisations will ask to see your GitHub profile as part of job applications <span class="co">[</span><span class="ot">@perezriverol2016</span><span class="co">]</span>!</span>
 <span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="ss">* </span>Create a free account on GitHub.</span>
 <span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="ss">    * </span><span class="dt">&lt;</span><span class="kw">a</span><span class="ot"> href</span><span class="op">=</span><span class="st">"https://github.com/join"</span><span class="ot"> target </span><span class="op">=</span><span class="st">"_blank"</span><span class="dt">&gt;</span>https://github.com/join<span class="dt">&lt;/</span><span class="kw">a</span><span class="dt">&gt;</span></span>

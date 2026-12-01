@@ -169,7 +169,7 @@
     "href": "index.html",
     "title": "Introduction to version Control with git and GitHub within RStudio",
     "section": "",
-    "text": "This work was originally created by Mike Croucher from RSE-Sheffield under a Creative Commons Attribution Share Alike 4.0 International. It was subsequently adapted by Malika Ihle during her time at Reproducible Research Oxford and alter the the LMU Open Science Center. The overview image is from Dumitru Uzun. You are free to use this work in your own projects.",
+    "text": "This work was originally created by Mike Croucher from RSE-Sheffield under a Creative Commons Attribution Share Alike 4.0 International. The original repository was created for a workshop organised by Malika Ihle at the International Society for Behavioural Ecology conference (Croucher and Krystalli 2016). It was subsequently adapted by Malika Ihle during her time at Reproducible Research Oxford and later at the LMU Open Science Center. The overview image is from Dumitru Uzun (Uzun, n.d.). You are free to use this work in your own projects.",
     "crumbs": [
       "Home",
       "Overview"
@@ -180,7 +180,7 @@
     "href": "index.html#about-this-work",
     "title": "Introduction to version Control with git and GitHub within RStudio",
     "section": "",
-    "text": "This work was originally created by Mike Croucher from RSE-Sheffield under a Creative Commons Attribution Share Alike 4.0 International. It was subsequently adapted by Malika Ihle during her time at Reproducible Research Oxford and alter the the LMU Open Science Center. The overview image is from Dumitru Uzun. You are free to use this work in your own projects.",
+    "text": "This work was originally created by Mike Croucher from RSE-Sheffield under a Creative Commons Attribution Share Alike 4.0 International. The original repository was created for a workshop organised by Malika Ihle at the International Society for Behavioural Ecology conference (Croucher and Krystalli 2016). It was subsequently adapted by Malika Ihle during her time at Reproducible Research Oxford and later at the LMU Open Science Center. The overview image is from Dumitru Uzun (Uzun, n.d.). You are free to use this work in your own projects.",
     "crumbs": [
       "Home",
       "Overview"
@@ -260,7 +260,7 @@
     "href": "installing-git/index.html#install-git",
     "title": "Installing and configuring Git",
     "section": "Install git",
-    "text": "Install git\nGit is one of the most popular version control systems in the world. It is free and open source.\n\nWindows & OS X: http://git-scm.com/downloads\n\nWindows: download the .exe file, run it and accept all the default settings (unless you know what you are doing) and keep clicking ‘next’\nOS X: at the link above, select the first option that suggests to install git through installing homebrew, by pasting a line of command provided in their instructions in your terminal, and accept the prompts appearing in your terminal.\n\nDebian/Ubuntu: sudo apt-get install git-core\nFedora/RedHat: sudo yum install git-core",
+    "text": "Install git\nGit is one of the most popular version control systems in the world (Chacon and Straub 2014). It is free and open source.\n\nWindows & OS X: http://git-scm.com/downloads\n\nWindows: download the .exe file, run it and accept all the default settings (unless you know what you are doing) and keep clicking ‘next’\nOS X: at the link above, select the first option that suggests to install git through installing homebrew, by pasting a line of command provided in their instructions in your terminal, and accept the prompts appearing in your terminal.\n\nDebian/Ubuntu: sudo apt-get install git-core\nFedora/RedHat: sudo yum install git-core",
     "crumbs": [
       "Home",
       "Tutorial",
@@ -284,14 +284,14 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "This tutorial was originally created by Mike Croucher and later adapted by Malika Ihle for the LMU Open Science Center."
+    "text": "This tutorial was originally created by Mike Croucher and Anna Krystalli (Croucher and Krystalli 2016), and later adapted by Malika Ihle for the LMU Open Science Center."
   },
   {
     "objectID": "about.html#contributors",
     "href": "about.html#contributors",
     "title": "About",
     "section": "",
-    "text": "This tutorial was originally created by Mike Croucher and later adapted by Malika Ihle for the LMU Open Science Center."
+    "text": "This tutorial was originally created by Mike Croucher and Anna Krystalli (Croucher and Krystalli 2016), and later adapted by Malika Ihle for the LMU Open Science Center."
   },
   {
     "objectID": "about.html#licenses",
@@ -305,7 +305,7 @@
     "href": "about.html#tutorial-template-quarto-extension",
     "title": "About",
     "section": "Tutorial Template Quarto Extension",
-    "text": "Tutorial Template Quarto Extension\nThis tutorial uses the lmu-osc/tutorial-template Quarto extension (Callahan 2026).\n\n\nCallahan, Patrick. 2026. LMU Open Science Center Tutorial Template: A Quarto Extension. https://doi.org/10.5281/zenodo.21263721."
+    "text": "Tutorial Template Quarto Extension\nThis tutorial uses the lmu-osc/tutorial-template Quarto extension (Callahan 2026).\n\n\nCallahan, Patrick. 2026. OSC Tutorial Template: A Quarto Extension. V. 1.0.1. Released. https://doi.org/10.5281/zenodo.21263721.\n\n\nCroucher, Mike, and Anna Krystalli. 2016. Introduction to Version Control with RStudio. Released. https://doi.org/10.5281/zenodo.61435."
   },
   {
     "objectID": "about.html#how-to-cite",
@@ -412,7 +412,7 @@
     "href": "SSH/index.html",
     "title": "Secure the connection between your computer and GitHub",
     "section": "",
-    "text": "When working with a GitHub repository, you’ll often need to identify yourself to GitHub using your username and password. However, since August 2021, higher security standards for this connection have become mandatory. Therefore, today we will use SSH keys to secure your identification to GitHub, as this is a common way to secure connections, which you may encounter again in other contexts in the future.\nSSH keys come in pairs, a public key that gets shared with services like GitHub, and a private key that is stored only on your computer. If the keys match, you’re granted access.\nThe procedure below only needs to be executed once per GitHub account and for each computer you will use to connect to GitHub.",
+    "text": "When working with a GitHub repository, you’ll often need to identify yourself to GitHub using your username and password. However, since August 2021, higher security standards for this connection have become mandatory (GitHub 2020). Therefore, today we will use SSH keys to secure your identification to GitHub, as this is a common way to secure connections, which you may encounter again in other contexts in the future.\nSSH keys come in pairs, a public key that gets shared with services like GitHub, and a private key that is stored only on your computer. If the keys match, you’re granted access.\nThe procedure below only needs to be executed once per GitHub account and for each computer you will use to connect to GitHub.",
     "crumbs": [
       "Home",
       "Tutorial",
@@ -460,7 +460,7 @@
     "href": "SSH/index.html#testing-your-connection-to-github",
     "title": "Secure the connection between your computer and GitHub",
     "section": "Testing your connection to GitHub",
-    "text": "Testing your connection to GitHub\n(These instructions are a slightly abbreviated version of the page here: https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection)\nFinally, we can “ask” GitHub at the command line if our connection is acceptable with the following code:\nssh -T git@github.com\n# Attempts to SSH to GitHub\nYou will likely be asked about “fingerprinting” to which you can type yes, fingerprinting is okay, and press Enter. You should then receive a message like this:\n&gt; Hi USERNAME! You've successfully authenticated, but GitHub does not\n&gt; provide shell access.\nThat’s it!\nGoing forward, you can use the SSH URL when cloning a repo to your local machine (we will cover this terminology and steps in the second tutorial). You are completely done with the setting up part, which you will need to repeat only if you change computer.\nLet the fun begin!",
+    "text": "Testing your connection to GitHub\n(These instructions are a slightly abbreviated version of GitHub’s guide to testing your SSH connection (GitHub 2026).)\nFinally, we can “ask” GitHub at the command line if our connection is acceptable with the following code:\nssh -T git@github.com\n# Attempts to SSH to GitHub\nYou will likely be asked about “fingerprinting” to which you can type yes, fingerprinting is okay, and press Enter. You should then receive a message like this:\n&gt; Hi USERNAME! You've successfully authenticated, but GitHub does not\n&gt; provide shell access.\nThat’s it!\nGoing forward, you can use the SSH URL when cloning a repo to your local machine (we will cover this terminology and steps in the second tutorial). You are completely done with the setting up part, which you will need to repeat only if you change computer.\nLet the fun begin!",
     "crumbs": [
       "Home",
       "Tutorial",
@@ -484,7 +484,7 @@
     "href": "github/index.html",
     "title": "Create an account on GitHub",
     "section": "",
-    "text": "Although git can be used on its own, most people choose to use it in conjunction with an online repository service. The most popular of these, by far, is GitHub.\nIt has become so standard that some organisations will ask to see your GitHub profile as part of job applications!\n\nCreate a free account on GitHub.\n\nhttps://github.com/join\n\n\nYou do not need to select any additional products proposed upon creation of the account.\n\n\n\n\n\n\n Back to top",
+    "text": "Although git can be used on its own, most people choose to use it in conjunction with an online repository service. The most popular of these, by far, is GitHub (Perez-Riverol et al. 2016).\nIt has become so standard that some organisations will ask to see your GitHub profile as part of job applications (Perez-Riverol et al. 2016)!\n\nCreate a free account on GitHub.\n\nhttps://github.com/join\n\n\nYou do not need to select any additional products proposed upon creation of the account.\n\n\n\n\n\n\n\n Back to topReferences\n\nPerez-Riverol, Yasset, Laurent Gatto, Rui Wang, Timo Sachsenberg, et al. 2016. “Ten Simple Rules for Taking Advantage of Git and GitHub.” PLOS Computational Biology 12 (7): e1004947. https://doi.org/10.1371/journal.pcbi.1004947.",
     "crumbs": [
       "Home",
       "Tutorial",

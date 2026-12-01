@@ -61,7 +61,26 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -535,7 +554,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>When working with a GitHub repository, you’ll often need to identify yourself to GitHub using your username and password. However, since August 2021, higher security standards for this connection have become mandatory. Therefore, today we will use <strong>SSH keys</strong> to secure your identification to GitHub, as this is a common way to secure connections, which you may encounter again in other contexts in the future.</p>
+<p>When working with a GitHub repository, you’ll often need to identify yourself to GitHub using your username and password. However, since August 2021, higher security standards for this connection have become mandatory <span class="citation" data-cites="github_tokenauth2021">(<a href="#ref-github_tokenauth2021" role="doc-biblioref">GitHub 2020</a>)</span>. Therefore, today we will use <strong>SSH keys</strong> to secure your identification to GitHub, as this is a common way to secure connections, which you may encounter again in other contexts in the future.</p>
 <p>SSH keys come in pairs, a public key that gets shared with services like GitHub, and a private key that is stored only on your computer. If the keys match, you’re granted access.</p>
 <p>The procedure below only needs to be executed once per GitHub account and for each computer you will use to connect to GitHub.</p>
 <section id="generating-an-ssh-key-pair" class="level2">
@@ -640,7 +659,7 @@ ssh-add ~/.ssh/github
 </section>
 <section id="testing-your-connection-to-github" class="level2">
 <h2 class="anchored" data-anchor-id="testing-your-connection-to-github">Testing your connection to GitHub</h2>
-<p>(These instructions are a slightly abbreviated version of the page here: https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection)</p>
+<p>(These instructions are a slightly abbreviated version of <a href="https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection">GitHub’s guide to testing your SSH connection</a> <span class="citation" data-cites="githubdocs_testssh">(<a href="#ref-githubdocs_testssh" role="doc-biblioref">GitHub 2026</a>)</span>.)</p>
 <p>Finally, we can “ask” GitHub at the command line if our connection is acceptable with the following code:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ssh</span> <span class="at">-T</span> git@github.com</span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Attempts to SSH to GitHub</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -655,10 +674,18 @@ Let the fun begin!</p>
 
 <!-- -->
 
+
 </section>
 
 
-<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-github_tokenauth2021" class="csl-entry" role="listitem">
+GitHub. 2020. <em>Token Authentication Requirements for Git Operations</em>. GitHub Blog. <a href="https://github.blog/2020-12-15-token-authentication-requirements-for-git-operations/">https://github.blog/2020-12-15-token-authentication-requirements-for-git-operations/</a>.
+</div>
+<div id="ref-githubdocs_testssh" class="csl-entry" role="listitem">
+GitHub. 2026. <em>Testing Your SSH Connection</em>. GitHub Docs. <a href="https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection">https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection</a>.
+</div>
+</div></section><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
 
 <ol>
 <li id="fn1"><p>The <code>-f</code> flag is optional. If you omit it, the key pair will be created in the default location, which is <code>~/.ssh/id_ed25519</code> for the private key and <code>~/.ssh/id_ed25519.pub</code> for the public key. However, we recommend using a descriptive name for your key pair, especially if you plan to use multiple keys for different purposes.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
@@ -1282,7 +1309,7 @@ Let the fun begin!</p>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Secure the connection between your computer and GitHub"</span></span>
 <span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
 <span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>When working with a GitHub repository, you'll often need to identify yourself to GitHub using your username and password. However, since August 2021, higher security standards for this connection have become mandatory. Therefore, today we will use **SSH keys** to secure your identification to GitHub, as this is a common way to secure connections, which you may encounter again in other contexts in the future. </span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>When working with a GitHub repository, you'll often need to identify yourself to GitHub using your username and password. However, since August 2021, higher security standards for this connection have become mandatory <span class="co">[</span><span class="ot">@github_tokenauth2021</span><span class="co">]</span>. Therefore, today we will use **SSH keys** to secure your identification to GitHub, as this is a common way to secure connections, which you may encounter again in other contexts in the future. </span>
 <span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>SSH keys come in pairs, a public key that gets shared with services like GitHub, and a private key that is stored only on your computer. If the keys match, you're granted access.</span>
 <span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a></span>
@@ -1452,7 +1479,7 @@ Let the fun begin!</p>
 <span id="cb14-172"><a href="#cb14-172" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb14-173"><a href="#cb14-173" aria-hidden="true" tabindex="-1"></a><span class="fu">## Testing your connection to GitHub</span></span>
 <span id="cb14-174"><a href="#cb14-174" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb14-175"><a href="#cb14-175" aria-hidden="true" tabindex="-1"></a>(These instructions are a slightly abbreviated version of the page here: https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection)</span>
+<span id="cb14-175"><a href="#cb14-175" aria-hidden="true" tabindex="-1"></a>(These instructions are a slightly abbreviated version of <span class="co">[</span><span class="ot">GitHub's guide to testing your SSH connection</span><span class="co">](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection)</span> <span class="co">[</span><span class="ot">@githubdocs_testssh</span><span class="co">]</span>.)</span>
 <span id="cb14-176"><a href="#cb14-176" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb14-177"><a href="#cb14-177" aria-hidden="true" tabindex="-1"></a>Finally, we can "ask" GitHub at the command line if our connection is acceptable with the following code:</span>
 <span id="cb14-178"><a href="#cb14-178" aria-hidden="true" tabindex="-1"></a></span>
