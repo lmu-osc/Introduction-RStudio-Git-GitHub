@@ -11,11 +11,13 @@ author:
 citation:
   title: "Introduction to Version Control with Git and GitHub within RStudio"
   url: https://lmu-osc.github.io/Introduction-RStudio-Git-GitHub
+  doi: 10.5281/zenodo.22132344
+  version: 1.0.1
 ---
 
 ## Contributors
 
-This tutorial was originally created by Mike Croucher and later adapted by Malika Ihle for the LMU Open Science Center.
+This tutorial was originally created by Mike Croucher and Anna Krystalli [@croucher2016], and later adapted by Malika Ihle for the LMU Open Science Center.
 
 ## Licenses
 
